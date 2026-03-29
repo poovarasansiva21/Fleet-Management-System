@@ -1,0 +1,4 @@
+[dotenv@17.3.1] injecting env (6) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+Database connected successfully.
+Models synchronized.
+Server is running on port 5000

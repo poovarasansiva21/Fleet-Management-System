@@ -1,0 +1,10 @@
+const mongoose = require('mongoose');
+
+const UserSchema = new mongoose.Schema({
+  username: { type: String, required: true, unique: true, trim: true },
+  email: { type: String, unique: true, sparse: true, trim: true, lowercase: true },
+  password_hash: { type: String, required: true },
+  role: { type: String, enum: ['Admin', 'Driver'], default: 'Driver', trim: true }
+}, { timestamps: true });
+
+module.exports = mongoose.model('User', UserSchema);
